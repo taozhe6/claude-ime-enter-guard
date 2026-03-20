@@ -2,6 +2,8 @@
 
 适用于 [Userscripts](https://apps.apple.com/app/userscripts/id1463298887)（Safari）/ Tampermonkey / Greasemonkey 的用户脚本，解决在 [Claude.ai](https://claude.ai) 使用输入法时按 Enter 确认候选字意外提交消息的问题。
 
+[![Greasy Fork](https://img.shields.io/badge/Greasy%20Fork-%E5%AE%89%E8%A3%85-brightgreen)](https://greasyfork.org/en/scripts/570363-claude-ime-guard-safari) [![GitHub](https://img.shields.io/badge/GitHub-源码-blue)](https://github.com/taozhe6/claude-ime-enter-guard)
+
 **[English →](README.md)**
 
 ---

@@ -2,6 +2,8 @@
 
 A userscript for [Userscripts](https://apps.apple.com/app/userscripts/id1463298887) (Safari) / Tampermonkey / Greasemonkey that prevents accidental message submission on [Claude.ai](https://claude.ai) when confirming IME candidates with Enter.
 
+[![Greasy Fork](https://img.shields.io/badge/Greasy%20Fork-install-brightgreen)](https://greasyfork.org/en/scripts/570363-claude-ime-guard-safari) [![GitHub](https://img.shields.io/badge/GitHub-source-blue)](https://github.com/taozhe6/claude-ime-enter-guard)
+
 **[中文说明 →](README.zh.md)**
 
 ---
