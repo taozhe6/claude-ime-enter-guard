@@ -6,6 +6,7 @@
 // @author       taozhe6
 // @match        https://claude.ai/*
 // @run-at       document-start
+// @license      MIT
 // @grant        none
 // ==/UserScript==
 
