@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Claude IME Guard (Safari)
-// @name:zh-CN        Claude 输入法 Enter 防误发 (Safari)
-// @description:zh-CN 在 claude.ai 使用中文输入法时，防止按 Enter 确认候选字意外发送消息（Safari 适配）
+// @name:zh-cn        Claude 输入法 Enter 防误发 (Safari)
+// @description:zh-cn 在 claude.ai 使用中文输入法时，防止按 Enter 确认候选字意外发送消息（Safari 适配）
 // @namespace    https://github.com/taozhe6/claude-ime-enter-guard
 // @version      0.3.0
 // @description  Prevent accidental send when confirming IME candidates on claude.ai (Safari-friendly)
